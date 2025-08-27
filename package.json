@@ -1,6 +1,6 @@
 {
-  "name": "muzzee",
-  "version": "1.0.0",
+  "name": "react-bits",
+  "version": "1.2.0",
   "description": "",
   "main": "dist/index.js",
   "type": "module",
